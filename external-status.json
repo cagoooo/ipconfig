@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-02T16:40:15.037Z",
-  "timeLabel": "00:40:15",
+  "timestamp": "2026-12-03T18:29:29.355Z",
+  "timeLabel": "02:29:29",
   "source": "github-actions-runner",
   "note": "外部視角（GitHub Actions ubuntu runner）— 已排除內網 IP；ping 類型用 TCP 連線探測（port 443/80/53），不是 ICMP",
   "results": [
@@ -11,7 +11,7 @@
       "host": "8.8.8.8",
       "type": "ping",
       "ok": true,
-      "avgMs": 3,
+      "avgMs": 9,
       "lossPercent": 0,
       "probeViaPort": 53
     },
@@ -22,7 +22,7 @@
       "host": "1.1.1.1",
       "type": "ping",
       "ok": true,
-      "avgMs": 3,
+      "avgMs": 7,
       "lossPercent": 0,
       "probeViaPort": 53
     },
@@ -33,7 +33,7 @@
       "host": "168.95.1.1",
       "type": "ping",
       "ok": true,
-      "avgMs": 187,
+      "avgMs": 149,
       "lossPercent": 0,
       "probeViaPort": 53
     },
@@ -44,7 +44,7 @@
       "host": "168.95.192.1",
       "type": "ping",
       "ok": true,
-      "avgMs": 187,
+      "avgMs": 149,
       "lossPercent": 0,
       "probeViaPort": 53
     },
@@ -55,7 +55,7 @@
       "host": "142.250.204.35",
       "type": "ping",
       "ok": true,
-      "avgMs": 183,
+      "avgMs": 142,
       "lossPercent": 0,
       "probeViaPort": 443
     },
@@ -66,7 +66,7 @@
       "host": "https://www.google.com",
       "type": "http",
       "ok": true,
-      "avgMs": 43,
+      "avgMs": 115,
       "lossPercent": 0
     },
     {
@@ -75,9 +75,9 @@
       "name": "YouTube",
       "host": "https://www.youtube.com",
       "type": "http",
-      "ok": false,
-      "avgMs": null,
-      "lossPercent": 100
+      "ok": true,
+      "avgMs": 260,
+      "lossPercent": 0
     },
     {
       "groupName": "Teaching",
@@ -86,7 +86,7 @@
       "host": "https://wordwall.net",
       "type": "http",
       "ok": true,
-      "avgMs": 144,
+      "avgMs": 199,
       "lossPercent": 0
     },
     {
@@ -96,7 +96,7 @@
       "host": "https://line.me",
       "type": "http",
       "ok": true,
-      "avgMs": 910,
+      "avgMs": 392,
       "lossPercent": 0
     },
     {
