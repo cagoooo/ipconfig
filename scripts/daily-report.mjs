@@ -6,11 +6,11 @@
 //
 // 必要環境變數：
 //   GEMINI_API_KEY  — Google AI Studio 取得（免費層）；只有「真的要產 AI 日報」時才需要
-//   GEMINI_MODEL    — 可選，預設 gemini-2.5-flash
+//   GEMINI_MODEL    — 可選，預設 gemini-3.5-flash-lite
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 
-const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 const escapeHtml = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({
